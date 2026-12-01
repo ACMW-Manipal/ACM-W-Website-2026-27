@@ -3,7 +3,7 @@ import React, { useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Instagram, Linkedin, Mail } from "lucide-react";
 
-import acmwLogo from "../assets/images/acmw.png";
+import acmwLogo from "../Assets/images/acmw.png";
 
 /* =========================================
    FOOTER LINKS
