@@ -35,8 +35,7 @@ const domains = [
   {
     title: "SMGD",
     fullTitle: "Social Media & Graphic Design",
-    image:
-      "https://undergradcareers.nd.edu/assets/392215/1200x/graphicdesign3.jpg",
+    image: `${import.meta.env.BASE_URL}images/domains/smgd.jpg`,
     description:
       "Creating visual identities, graphics, and digital content.",
   },
