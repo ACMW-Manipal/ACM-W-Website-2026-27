@@ -1,0 +1,772 @@
+
+/* =========================================
+   ACM-W BOARD PAGE
+========================================= */
+
+.board-page {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #030014;
+  color: #ffffff;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.board-dotgrid {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.board-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.board-page-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 190px 24px 50px;
+  text-align: center;
+}
+
+.board-eyebrow {
+  color: #4b83c4;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.3em;
+}
+
+.board-page-header h1 {
+  margin: 25px 0;
+  color: #ffffff;
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.board-intro {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: clamp(1rem, 2vw, 1.25rem);
+}
+
+/* =========================================
+   BOARD YEAR SELECTOR
+========================================= */
+
+.board-year-selector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  max-width: 1100px;
+  margin: 0 auto 60px;
+  padding: 0 20px;
+}
+
+.board-year-button {
+  padding: 12px 25px;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  background: rgba(255, 255, 255, 0.07);
+  color: rgba(255, 255, 255, 0.75);
+
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  transition: all 0.3s ease;
+}
+
+.board-year-button:hover {
+  background: rgba(59, 130, 246, 0.2);
+  border-color: #3b82f6;
+  color: #ffffff;
+}
+
+.board-year-button.active {
+  background: #2b609e;
+  border-color: #4a8ed1;
+  color: #ffffff;
+}
+
+/* =========================================
+   BOARD SECTION
+========================================= */
+
+.board-section {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 30px 130px;
+  box-sizing: border-box;
+}
+
+.board-section > h2 {
+  margin: 0 0 75px;
+  text-align: center;
+  color: #ffffff;
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-weight: 800;
+}
+
+/* =========================================
+   STAGGERED MEMBER GRID
+========================================= */
+
+.board-members-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  justify-items: center;
+
+  column-gap: 38px;
+  row-gap: 45px;
+
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Staggered positions */
+
+.board-offset-0 {
+  margin-top: 0;
+}
+
+.board-offset-1 {
+  margin-top: 55px;
+}
+
+.board-offset-2 {
+  margin-top: 20px;
+}
+
+.board-offset-3 {
+  margin-top: 35px;
+}
+
+/* =========================================
+   MEMBER CARD
+========================================= */
+
+.board-member-card {
+  position: relative;
+  width: 100%;
+  max-width: 310px;
+  height: 410px;
+
+  overflow: hidden;
+  border-radius: 28px;
+
+  background: #e5e9ff;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.28);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.board-member-card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 20px 45px rgba(43, 96, 158, 0.28);
+}
+
+/* =========================================
+   CARD FRONT
+========================================= */
+
+.board-card-front {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Photo section with curved bottom */
+
+.board-card-photo {
+  position: relative;
+  width: 100%;
+  height: 72%;
+  overflow: hidden;
+
+  border-radius: 0 0 50% 50% / 0 0 17% 17%;
+}
+
+.board-card-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.board-photo-placeholder {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+    145deg,
+    #172748,
+    #355a8d
+  );
+
+  color: #a6c9f5;
+}
+
+/* Name and position */
+
+.board-card-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px 15px 18px;
+  text-align: center;
+  color: #080b1a;
+}
+
+.board-card-info h3 {
+  margin: 0 0 10px;
+  font-size: clamp(1.1rem, 1.6vw, 1.45rem);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.board-card-info p {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* =========================================
+   FROSTED GLASS HOVER OVERLAY
+========================================= */
+
+.board-card-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 25px;
+  box-sizing: border-box;
+
+  background: rgba(219, 229, 255, 0.64);
+
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transition:
+    opacity 0.35s ease,
+    visibility 0.35s ease;
+}
+
+/* SHOW OVERLAY ONLY ON HOVER OR MOBILE TOGGLE */
+
+.board-card-overlay.visible,
+.board-member-card:hover .board-card-overlay {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.board-overlay-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  width: 100%;
+  text-align: center;
+  color: #080b1a;
+}
+
+.board-overlay-content h3 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.board-overlay-content p {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+/* =========================================
+   SMALL SOCIAL ICONS
+========================================= */
+
+.board-social-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 12px;
+}
+
+.board-social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 43px;
+  height: 43px;
+
+  border-radius: 14px;
+  border: 1px solid rgba(20, 45, 85, 0.2);
+
+  background: rgba(255, 255, 255, 0.45);
+  color: #102c52;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.board-social-links a:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.board-no-socials {
+  color: #405575;
+  font-size: 0.8rem;
+}
+
+/* =========================================
+   MOBILE VIEW BUTTON
+========================================= */
+
+.board-mobile-toggle {
+  display: none;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .board-members-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 720px;
+    gap: 35px;
+  }
+
+  .board-member-card {
+    max-width: 300px;
+  }
+
+  .board-offset-1,
+  .board-offset-3 {
+    margin-top: 35px;
+  }
+
+  .board-offset-2 {
+    margin-top: 0;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 720px) {
+  .board-page-header {
+    padding: 205px 18px 35px;
+  }
+
+  .board-page-header h1 {
+    font-size: clamp(2.3rem, 9vw, 3.5rem);
+  }
+
+  .board-year-selector {
+    gap: 8px;
+    margin-bottom: 45px;
+  }
+
+  .board-year-button {
+    padding: 10px 16px;
+    font-size: 0.78rem;
+  }
+
+  .board-section {
+    padding: 0 18px 90px;
+  }
+
+  .board-section > h2 {
+    margin-bottom: 40px;
+  }
+
+  .board-members-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .board-member-card {
+    height: 300px;
+    border-radius: 20px;
+  }
+
+  .board-card-info h3 {
+    font-size: 0.9rem;
+  }
+
+  .board-card-info p {
+    font-size: 0.75rem;
+  }
+
+  .board-overlay-content {
+    gap: 10px;
+  }
+
+  .board-overlay-content h3 {
+    font-size: 0.95rem;
+  }
+
+  .board-overlay-content p {
+    font-size: 0.75rem;
+  }
+
+  .board-social-links {
+    gap: 8px;
+  }
+
+  .board-social-links a {
+    width: 36px;
+    height: 36px;
+  }
+
+  .board-mobile-toggle {
+    display: block;
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    z-index: 5;
+
+    padding: 5px 9px;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+
+    background: rgba(255, 255, 255, 0.8);
+    color: #080b1a;
+
+    font-size: 0.7rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .board-offset-0,
+  .board-offset-1,
+  .board-offset-2,
+  .board-offset-3 {
+    margin-top: 0;
+  }
+
+  .board-offset-1,
+  .board-offset-3 {
+    margin-top: 25px;
+  }
+}
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 420px) {
+  .board-members-grid {
+    grid-template-columns: 1fr;
+    max-width: 300px;
+    gap: 25px;
+  }
+
+  .board-member-card {
+    width: 100%;
+    height: 390px;
+  }
+
+  .board-offset-0,
+  .board-offset-1,
+  .board-offset-2,
+  .board-offset-3 {
+    margin-top: 0;
+  }
+
+  .board-card-info h3 {
+    font-size: 1.2rem;
+  }
+
+  .board-card-info p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .board-member-card,
+  .board-card-overlay,
+  .board-social-links a {
+    transition: none;
+  }
+}
+/* =========================================
+   BOARD - 4 COLUMNS × 2 ROWS
+========================================= */
+
+/* DESKTOP: 4 MEMBERS PER ROW */
+
+@media (min-width: 1025px) {
+  .board-members-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 1350px;
+    column-gap: 25px;
+    row-gap: 45px;
+  }
+
+  .board-section {
+    max-width: 1450px;
+  }
+
+  .board-member-card {
+    max-width: 290px;
+    height: 390px;
+  }
+
+  /* Keep the staggered arrangement subtle */
+  .board-offset-0 {
+    margin-top: 0;
+  }
+
+  .board-offset-1 {
+    margin-top: 20px;
+  }
+
+  .board-offset-2 {
+    margin-top: 0;
+  }
+
+  .board-offset-3 {
+    margin-top: 20px;
+  }
+}
+
+/* TABLET: 2 MEMBERS PER ROW */
+
+@media (min-width: 721px) and (max-width: 1024px) {
+  .board-members-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE: KEEP EXISTING RESPONSIVE LAYOUT */
+/* =========================================
+   MORE PRONOUNCED ZIGZAG BOARD LAYOUT
+========================================= */
+
+@media (min-width: 1025px) {
+
+  .board-members-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 25px;
+    row-gap: 35px;
+    align-items: start;
+  }
+
+  /* Alternating UP and DOWN cards */
+
+  .board-offset-0 {
+    margin-top: 0;
+  }
+
+  .board-offset-1 {
+    margin-top: 85px;
+  }
+
+  .board-offset-2 {
+    margin-top: 0;
+  }
+
+  .board-offset-3 {
+    margin-top: 85px;
+  }
+}
+
+/* =========================================
+   BOARD PHOTO DISPLAY REFINEMENTS
+========================================= */
+
+.board-card-photo {
+  background: #172748;
+}
+
+.board-card-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center 20%;
+
+  image-rendering: auto;
+
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* =========================================
+   BOARD IMAGE CLARITY FIX
+========================================= */
+
+.board-card-photo {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Keep original image sharp */
+
+.board-card-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center top;
+
+  image-rendering: auto;
+
+  filter: none;
+  opacity: 1;
+
+  transform: none;
+  backface-visibility: visible;
+}
+
+/* Make sure hidden glass does not cover photo */
+
+.board-card-overlay:not(.visible) {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+/* =========================================
+   TOUCH DEVICES — OVERLAY FIX
+========================================= */
+
+@media (hover: none) {
+  .board-member-card:hover .board-card-overlay:not(.visible) {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+/* =========================================
+   BOARD HEADER — MATCH EVENTS
+========================================= */
+
+.board-page .board-page-header {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+
+  padding: 170px clamp(18px, 4vw, 48px) 40px;
+
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* MAIN HEADING */
+
+.board-page .board-page-header h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+
+  margin: 0;
+
+  background: linear-gradient(
+    180deg,
+    #ffffff 40%,
+    #888888 100%
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* DESCRIPTION — SAME AS EVENTS */
+
+.board-page .board-page-header .board-intro {
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.7;
+
+  color: rgba(255, 255, 255, 0.7);
+
+  margin: 15px 0 0;
+  text-align: left;
+}
+
+/* MOBILE */
+
+@media (max-width: 720px) {
+  .board-page .board-page-header {
+    padding: 200px clamp(18px, 5vw, 28px) 35px;
+  }
+
+  .board-page .board-page-header h1 {
+    font-size: clamp(2rem, 7vw, 3rem);
+  }
+
+  .board-page .board-page-header .board-intro {
+    font-size: 0.9rem;
+  }
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 400px) {
+  .board-page .board-page-header h1 {
+    font-size: clamp(1.8rem, 8vw, 2.4rem);
+  }
+}

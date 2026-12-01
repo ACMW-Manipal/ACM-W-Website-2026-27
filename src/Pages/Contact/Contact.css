@@ -1,0 +1,513 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Replace this with your exact Figma Background Hex code */
+  background-color: #030014; 
+  color: white;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* =========================================
+   CONNECT SECTION - FIXED TWO COLUMN LAYOUT
+========================================= */
+
+.connect-section {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 30px 30px 30px;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* HEADING */
+
+.connect-heading {
+  margin-bottom: 25px;
+}
+
+.connect-heading h2 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 3.75rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .connect-heading h2 {
+    font-size: clamp(2.2rem, 9vw, 3.75rem);
+  }
+}
+
+.connect-heading-line {
+  width: 190px;
+  height: 6px;
+  background: #2b609e;
+  border-radius: 20px;
+  transition: width 1s ease;
+}
+
+.connect-heading:hover .connect-heading-line {
+  width: 250px;
+}
+
+.connect-heading p {
+  max-width: 650px;
+  margin: 30px 0 0;
+  color: #9ca3af;
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+/* TWO COLUMNS */
+
+.connect-two-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  align-items: start;
+  column-gap: 30px;
+  width: 100%;
+}
+
+.connect-left-column {
+  min-width: 0;
+  display: flex;
+  justify-content: flex-start;
+}
+
+/* GET IN TOUCH BOX */
+
+.connect-info-box {
+  width: 100%;
+  max-width: 495.44px;
+  min-height: 283px;
+  padding: 32px;
+  box-sizing: border-box;
+
+  background: #031224cc;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 19px;
+
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(1px);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  transition: transform 0.3s ease;
+}
+
+.connect-info-box:hover {
+  transform: scale(1.01);
+}
+
+.connect-info-box h3 {
+  margin: 0 0 24px;
+  color: white;
+  font-size: 1.875rem;
+  font-weight: 700;
+}
+
+.connect-info-items {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.connect-info-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.connect-info-item img {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.connect-info-item h4 {
+  margin: 0;
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.connect-info-item p,
+.connect-info-item a {
+  margin: 0;
+  color: #9ca3af;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+.connect-info-item a {
+  overflow-wrap: anywhere;
+}
+
+.connect-info-item a:hover {
+  color: #2b609e;
+}
+
+/* SOCIAL CIRCLES - RIGHT SIDE */
+
+.connect-social-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+}
+
+.connect-social-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.connect-social-column a {
+  display: block;
+  text-decoration: none;
+}
+
+.connect-social-circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  text-align: center;
+  cursor: pointer;
+
+  transition:
+    transform 0.5s ease,
+    background 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.connect-social-circle:hover {
+  transform: scale(1.08);
+}
+
+.connect-social-circle img {
+  width: 48px;
+  height: 48px;
+  filter: brightness(0) invert(1);
+}
+
+.connect-social-name {
+  margin-top: 8px;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.connect-social-subtitle {
+  font-size: 0.75rem;
+  opacity: 0.6;
+}
+
+/* RESPONSIVE SIZES */
+
+@media (max-width: 1150px) {
+  .connect-social-circle {
+    width: 160px;
+    height: 160px;
+  }
+
+  .connect-social-top {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 850px) {
+  .connect-two-columns {
+    grid-template-columns: 1fr;
+    row-gap: 40px;
+  }
+
+  .connect-left-column {
+    justify-content: center;
+  }
+
+  .connect-social-circle {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .connect-section {
+  padding: 25px 16px 65px;
+}
+
+.connect-heading {
+  margin-bottom: 20px;
+}
+
+  .connect-heading p {
+    font-size: 1rem;
+  }
+
+  .connect-info-box {
+    padding: 24px;
+  }
+
+  .connect-social-circle {
+    width: min(39vw, 160px);
+    height: min(39vw, 160px);
+  }
+
+  .connect-social-circle img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .connect-social-name {
+    font-size: 1rem;
+  }
+
+  .connect-social-subtitle {
+    font-size: 0.6rem;
+  }
+}
+
+/* =========================================
+   CONNECT HEADING - ORIGINAL APPEARANCE
+========================================= */
+
+.connect-heading h2.connect-original-heading {
+  margin: 0 0 8px;
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 35px;
+  font-weight: 900;
+
+  line-height: 1;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+
+.connect-heading h2.connect-original-heading span {
+  color: #2B609E;
+}
+
+/* =========================================
+   EVEN SOCIAL CIRCLE SPACING
+========================================= */
+
+.connect-social-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 0.1px;
+  width: 100%;
+}
+
+.connect-social-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* =========================================
+   RESPONSIVE ADJUSTMENTS
+========================================= */
+
+@media (max-width: 1150px) {
+  .connect-social-top {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 720px) {
+  .connect-heading h2.connect-original-heading {
+    font-size: clamp(1.8rem, 8vw, 35px);
+    line-height: 1.1;
+  }
+
+  .connect-social-top {
+    gap: 12px;
+  }
+}
+
+/* =========================================
+   SOCIAL CIRCLE SPACING - SMALLER WINDOWS
+========================================= */
+
+@media (min-width: 851px) and (max-width: 1150px) {
+  .connect-social-top {
+    column-gap: 45px;
+    justify-content: center;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 850px) {
+  .connect-social-top {
+    column-gap: 55px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .connect-social-top {
+    column-gap: 20px;
+    justify-content: center;
+  }
+}
+/* =========================================
+   SMALL MOBILE — SOCIAL CIRCLE SPACING
+========================================= */
+
+@media (max-width: 400px) {
+  .connect-social-top {
+    column-gap: 10px;
+  }
+
+  .connect-social-circle {
+    width: min(37vw, 145px);
+    height: min(37vw, 145px);
+  }
+}
+
+/* =========================================
+   CONTACT HEADER — MATCH EVENTS
+========================================= */
+
+.contact-page-wrapper .contact-main-hero {
+  width: 100%;
+  max-width: 1250px;
+  min-height: 0;
+
+  margin: 0 auto;
+
+  padding: 170px clamp(18px, 4vw, 48px) 40px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  text-align: left;
+}
+
+/* MAIN HEADING */
+
+.contact-page-wrapper .contact-main-title {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+
+  margin: 0;
+
+  text-transform: uppercase;
+
+  background: linear-gradient(
+    180deg,
+    #ffffff 40%,
+    #888888 100%
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* DESCRIPTION — SAME AS EVENTS */
+
+.contact-page-wrapper .contact-main-description {
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.7;
+
+  color: rgba(255, 255, 255, 0.7);
+
+  max-width: 650px;
+  margin: 0;
+
+  text-align: left;
+}
+
+/* MOBILE */
+
+@media (max-width: 720px) {
+  .contact-page-wrapper .contact-main-hero {
+    padding: 200px clamp(18px, 5vw, 28px) 35px;
+  }
+
+  .contact-page-wrapper .contact-main-title {
+    font-size: clamp(2rem, 7vw, 3rem);
+  }
+
+  .contact-page-wrapper .contact-main-description {
+    font-size: 0.9rem;
+  }
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 400px) {
+  .contact-page-wrapper .contact-main-title {
+    font-size: clamp(1.8rem, 8vw, 2.4rem);
+  }
+}
+/* CONTACT HEADING — MATCH EVENTS POSITION */
+
+.contact-page-wrapper .contact-main-hero {
+  padding-top: 170px;
+  justify-content: flex-start;
+}
+
+/* MOBILE */
+
+@media (max-width: 720px) {
+  .contact-page-wrapper .contact-main-hero {
+    padding-top: 200px;
+  }
+}
+/* FIX SPACING BETWEEN CONTACT HEADING AND DESCRIPTION */
+
+.contact-page-wrapper .contact-main-description {
+  margin-top: 15px;
+}
+/* REDUCE GAP BELOW CONNECT WITH US */
+
+.connect-heading {
+  margin-bottom: 25px;
+}
+
+.connect-section {
+  padding-top: 10px;
+}

@@ -1,0 +1,255 @@
+@import "tailwindcss";
+
+:root {
+  background-color: #030014;
+  color: white;
+}
+
+/* Smooth Infinite Scroll */
+@keyframes scrollLeft {
+  from { transform: translateX(0); }
+  to { transform: translateX(-33.33%); }
+}
+
+@keyframes scrollRight {
+  from { transform: translateX(-33.33%); }
+  to { transform: translateX(0); }
+}
+
+.animate-slide {
+  display: flex;
+  width: fit-content;
+}
+
+.slide-left {
+  animation: scrollLeft 40s linear infinite;
+}
+
+.slide-right {
+  animation: scrollRight 40s linear infinite;
+}
+
+.animate-fade-in {
+  animation: fadeIn 1.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Clean UI */
+::-webkit-scrollbar {
+  display: none;
+}
+/* =========================================
+   GALLERY PAGE LAYOUT
+========================================= */
+
+.gallery-page {
+  min-height: 100vh;
+  background: #030014;
+  color: white;
+  overflow: hidden;
+  padding: 170px 0 90px;
+}
+
+/* =========================================
+   GALLERY HEADING — LEFT ALIGNED
+========================================= */
+
+.gallery-heading {
+  width: 100%;
+  max-width: 1250px;
+
+  margin: 0 auto;
+
+  padding:
+    0
+    clamp(18px, 4vw, 48px)
+    65px;
+
+  text-align: left;
+}
+
+/* DESCRIPTION BELOW GALLERY */
+
+.gallery-heading > p:last-child {
+  color: rgba(255, 255, 255, 0.65);
+
+  font-family: var(--acmw-font-body, "Poppins", sans-serif);
+  font-size: 1.1rem;
+  line-height: 1.7;
+
+  max-width: 650px;
+
+  margin: 0;
+  text-align: left;
+}
+
+/*.gallery-heading {
+  text-align: center;
+  padding: 0 20px 65px;
+}*/
+
+.gallery-eyebrow {
+  color: #2B609E;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.35em;
+  margin-bottom: 20px;
+}
+.gallery-heading h1 {
+  font-family: var(--acmw-font-heading, "Poppins", sans-serif);
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+
+  margin: 0 0 25px;
+
+  background: linear-gradient(
+    180deg,
+    #ffffff 40%,
+    #888888 100%
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+/*.gallery-heading h1 {
+  font-size: clamp(3.5rem, 9vw, 7rem);
+  font-weight: 900;
+  line-height: 1;
+  margin: 0 0 25px;
+  color: white;
+}*/
+
+
+/* Pause animation when hovering over images */
+
+.slider-wrapper:hover .animate-slide {
+  animation-play-state: paused;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 720px) {
+  .gallery-page {
+    padding-top: 190px;
+  }
+
+  .gallery-heading {
+  padding:
+    0
+    clamp(18px, 5vw, 28px)
+    40px;
+
+  text-align: left;
+}
+.gallery-heading h1 {
+  font-size: clamp(2rem, 7vw, 3rem);
+}
+  /*.gallery-heading h1 {
+    font-size: 3.5rem;
+  }*/
+
+  .gallery-heading > p:last-child {
+    font-size: 0.95rem;
+  }
+}
+
+/* =========================================
+   GALLERY DOT GRID BACKGROUND
+========================================= */
+
+.gallery-page {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  background: #030014;
+  overflow: hidden;
+}
+
+/* DotGrid behind gallery */
+
+.gallery-dotgrid-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Gallery content above DotGrid */
+
+.gallery-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+/* Keep gallery sliders above background */
+
+.gallery-page .sliders-section {
+  position: relative;
+  z-index: 1;
+}
+/* =========================================
+   FIX GALLERY HEADING AND DESCRIPTION
+========================================= */
+
+.gallery-page .gallery-content .gallery-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+
+  padding: 0 clamp(18px, 4vw, 48px) 65px;
+  text-align: left;
+}
+
+.gallery-page .gallery-content .gallery-heading h1 {
+  width: 100%;
+  margin: 0 0 15px;
+  text-align: left;
+}
+
+.gallery-page .gallery-content .gallery-heading > p {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+
+  margin: 0;
+  padding: 0;
+
+  text-align: left;
+  align-self: flex-start;
+}
+
+/* MOBILE */
+
+@media (max-width: 720px) {
+  .gallery-page .gallery-content .gallery-heading {
+    padding: 0 clamp(18px, 5vw, 28px) 40px;
+  }
+}
+/* MATCH GALLERY DESCRIPTION SIZE WITH EVENTS */
+
+.gallery-page .gallery-content .gallery-heading > p {
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* MOBILE */
+
+@media (max-width: 720px) {
+  .gallery-page .gallery-content .gallery-heading > p {
+    font-size: 0.9rem;
+  }
+}

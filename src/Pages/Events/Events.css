@@ -1,0 +1,1170 @@
+
+/* =========================================
+   ACM-W MANIPAL — EVENTS PAGE
+   CLEANED STYLESHEET
+========================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+
+/* =========================================
+   PAGE & BACKGROUND
+========================================= */
+
+.events-page {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  background: #030014;
+  color: #ffffff;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.events-page * {
+  box-sizing: border-box;
+}
+
+.events-dotgrid {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.events-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+/* =========================================
+   EVENTS HERO
+========================================= */
+
+.events-hero {
+  position: relative;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 190px 60px 40px;
+}
+
+.events-hero h1 {
+  margin: 0;
+  color: #ffffff;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+.events-hero > p {
+  margin: 15px 0 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* =========================================
+   UPCOMING / PAST TABS
+========================================= */
+
+.events-tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.events-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 52px;
+  padding: 12px 32px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.1);
+  color: #bbbbbb;
+
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.events-tab:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.events-tab.active {
+  background: #2b609e;
+  color: #ffffff;
+}
+
+/* =========================================
+   UPCOMING EVENT CARD
+========================================= */
+
+.events-upcoming {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px 80px;
+}
+
+.events-card {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  max-width: 550px;
+  margin: 0 auto;
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.events-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(43, 96, 158, 0.2);
+}
+
+.events-card-image {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.events-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.events-card-date {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+
+  padding: 7px 12px;
+  border-radius: 8px;
+
+  background: rgba(0, 0, 0, 0.75);
+  color: #ffffff;
+
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.events-card-content {
+  padding: 32px;
+}
+
+.events-card-content h2 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.events-card-content p {
+  margin: 0 0 24px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+}
+
+.events-registration-status {
+  display: inline-block;
+
+  padding: 12px 24px;
+  border-radius: 24px;
+
+  background: rgba(43, 96, 158, 0.15);
+  border: 1px solid rgba(43, 96, 158, 0.35);
+
+  color: #a9d2f5;
+  font-size: 0.85rem;
+}
+
+/* =========================================
+   EVENT ARCHIVE
+========================================= */
+
+.events-folder-archive {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+
+  padding: 45px 25px 90px;
+}
+
+.events-folder-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.events-folder-heading h2 {
+  margin: 0 0 15px;
+
+  color: #ffffff;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.035em;
+}
+
+.events-folder-heading p {
+  max-width: 750px;
+  margin: 0 auto;
+
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* =========================================
+   FROSTED FOLDER GRID
+========================================= */
+
+.events-folder-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  column-gap: 5px;
+  row-gap: 25px;
+
+  width: 100%;
+  max-width: 1700px;
+  margin: 0 auto;
+  padding: 10px 0 50px;
+}
+
+/* =========================================
+   FOLDER PREVIEW BUTTON
+========================================= */
+
+.events-folder-preview-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+
+  background: transparent;
+  border: none;
+  appearance: none;
+  -webkit-appearance: none;
+
+  color: #ffffff;
+  font-family: inherit;
+
+  cursor: pointer;
+}
+
+/* =========================================
+   LARGER FOLDER PREVIEW
+========================================= */
+
+.events-folder-preview-stage {
+  position: relative;
+  width: 100%;
+  height: 580px;
+  overflow: visible;
+  background: transparent;
+
+  transition:
+    transform 0.35s ease,
+    filter 0.35s ease;
+}
+
+/*
+   The actual folder design comes from
+   FrostedFolderLookbook.jsx.
+
+   We do not recreate its gradients,
+   cover, spine, paper or binder clip here.
+*/
+
+.events-folder-preview-stage .ffl-root {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+
+  background: transparent;
+  pointer-events: none;
+}
+
+/*
+   IMPORTANT:
+
+   Preview scaling is already handled
+   inside FrostedFolderLookbook.jsx.
+
+   Do not add another CSS scale here.
+*/
+
+.events-folder-preview-button:hover
+.events-folder-preview-stage {
+  transform: translateY(-8px);
+
+  filter: drop-shadow(
+    0 15px 25px rgba(43, 96, 158, 0.25)
+  );
+}
+
+/* =========================================
+   EVENT COUNT
+========================================= */
+
+.events-folder-preview-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: -90px;
+  padding: 7px 17px;
+
+  border: 1px solid rgba(120, 180, 225, 0.25);
+  border-radius: 30px;
+
+  background: rgba(43, 96, 158, 0.12);
+
+  color: #a9cde8;
+
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+
+  white-space: nowrap;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.events-folder-preview-button:hover
+.events-folder-preview-count {
+  background: rgba(43, 96, 158, 0.25);
+  border-color: rgba(120, 180, 225, 0.55);
+  color: #ffffff;
+}
+
+.events-folder-preview-button:focus-visible {
+  outline: 2px solid #80baff;
+  outline-offset: 5px;
+  border-radius: 15px;
+}
+
+/* =========================================
+   YEAR HEADING + ALL YEARS BUTTON
+========================================= */
+
+.events-year-heading-row {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  max-width: 1300px;
+
+  min-height: 160px;
+
+  margin: 90px auto 20px;
+}
+
+/* CENTER YEAR TEXT */
+
+.events-year-heading-text {
+  text-align: center;
+}
+
+.events-year-heading-text p {
+  margin: 0 0 10px;
+
+  color: #8eb9ed;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.events-year-heading-text h1 {
+  margin: 8px 0;
+
+  color: #ffffff;
+  font-size: clamp(55px, 6vw, 85px);
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.events-year-heading-text span {
+  color: #aeb8cf;
+  font-size: 15px;
+}
+
+/* =========================================
+   ALL YEARS / BACK BUTTON
+
+   Matches Upcoming Events tab styling
+========================================= */
+
+.events-glass-back,
+.events-glass-back:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: fit-content;
+  min-height: 48px;
+
+  padding: 12px 24px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  border: none;
+  border-radius: 999px;
+
+  color: #bbbbbb;
+
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.4;
+
+  text-decoration: none !important;
+
+  box-shadow: none;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* TEXT */
+
+.events-glass-back span {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  text-decoration: none !important;
+}
+
+/* ARROW */
+
+.events-glass-back svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+
+  color: inherit;
+
+  transition: transform 0.25s ease;
+}
+
+/* HOVER */
+
+.events-glass-back:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  text-decoration: none !important;
+}
+
+.events-glass-back:hover svg {
+  transform: translateX(-3px);
+}
+
+/* POSITION BUTTON LEFT OF YEAR */
+
+.events-year-heading-row .events-glass-back {
+  position: absolute;
+  left: 0;
+  top: 50%;
+
+  transform: translateY(-50%);
+}
+
+.events-year-heading-row .events-glass-back:hover {
+  transform: translateY(-50%);
+}
+
+.events-glass-back:focus-visible {
+  outline: 2px solid #80baff;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   SELECTED YEAR FOLDER
+========================================= */
+
+.events-folder-view {
+  width: 100%;
+}
+
+.events-folder-selected-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.events-folder-selected-heading p {
+  margin: 0 0 10px;
+
+  color: #80baff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.events-folder-selected-heading h2 {
+  margin: 0 0 10px;
+
+  color: #ffffff;
+  font-size: clamp(3rem, 7vw, 5rem);
+  font-weight: 900;
+}
+
+.events-folder-selected-heading span {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.95rem;
+}
+
+/* =========================================
+   FULL-SIZE FOLDER STAGE
+========================================= */
+
+.events-folder-stage {
+  width: 100%;
+  max-width: 1250px;
+
+  margin: 0 auto 50px;
+
+  overflow: hidden;
+  border-radius: 20px;
+
+  background: #030014;
+}
+
+/* =========================================
+   EVENT DETAIL HEADER
+========================================= */
+
+.events-detail-header {
+  width: 100%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 175px 30px 45px;
+
+  text-align: center;
+}
+
+.events-detail-header h1 {
+  margin: 18px 0 0;
+
+  color: #ffffff;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 900;
+  line-height: 1.15;
+
+  overflow-wrap: anywhere;
+}
+
+.events-detail-eyebrow {
+  margin: 25px 0 0;
+
+  color: #4a8ed1;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+/* =========================================
+   EVENT PHOTO GALLERY
+========================================= */
+
+.events-photo-grid {
+  display: grid;
+
+  grid-template-columns: repeat(
+    2,
+    minmax(0, 1fr)
+  );
+
+  gap: 24px;
+
+  width: 100%;
+  max-width: 1150px;
+
+  margin: 0 auto;
+  padding: 30px 30px 60px;
+}
+
+.events-photo-item {
+  display: block;
+
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  background: rgba(255, 255, 255, 0.04);
+
+  text-align: left;
+  cursor: zoom-in;
+
+  appearance: none;
+  -webkit-appearance: none;
+
+  transition: transform 0.3s ease;
+}
+
+.events-photo-item:hover {
+  transform: translateY(-5px);
+}
+
+.events-photo-item img {
+  display: block;
+
+  width: 100%;
+  height: 290px;
+
+  object-fit: cover;
+}
+
+.events-photo-item:focus-visible {
+  outline: 2px solid #5a8fff;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   EVENT DESCRIPTION
+========================================= */
+
+.events-description {
+  width: 100%;
+  max-width: 1150px;
+
+  margin: 0 auto;
+  padding: 0 30px 100px;
+}
+
+.events-description-glass {
+  padding: 40px;
+
+  background: rgba(15, 15, 30, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 24px;
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.events-description-glass h2 {
+  margin: 0 0 20px;
+
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.events-description-glass p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+
+/* =========================================
+   PHOTO LIGHTBOX
+========================================= */
+
+.events-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(0, 0, 0, 0.94);
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  cursor: zoom-out;
+}
+
+.events-lightbox > img {
+  display: block;
+
+  max-width: 90vw;
+  max-height: 88vh;
+
+  width: auto;
+  height: auto;
+
+  object-fit: contain;
+  border-radius: 14px;
+
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+
+  cursor: default;
+}
+
+/* CLOSE BUTTON */
+
+.events-lightbox-close {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 100001;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+
+  background: rgba(30, 30, 50, 0.95);
+  color: #ffffff;
+
+  font-size: 30px;
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.events-lightbox-close:hover {
+  background: #2b609e;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .events-hero {
+    padding: 170px 35px 35px;
+  }
+
+  .events-folder-preview-grid {
+    grid-template-columns: repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+    column-gap: 15px;
+    row-gap: 30px;
+  }
+
+  .events-folder-preview-stage {
+    height: 440px;
+  }
+
+  .events-folder-preview-count {
+    margin-top: -45px;
+  }
+
+  .events-folder-archive {
+    padding: 35px 20px 80px;
+  }
+
+  .events-photo-item img {
+    height: 250px;
+  }
+
+  .events-year-heading-row {
+    margin-top: 100px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+  .events-hero {
+    padding: 200px 20px 30px;
+  }
+
+  .events-hero h1 {
+    font-size: clamp(2rem, 8vw, 3rem);
+    letter-spacing: -0.03em;
+    overflow-wrap: anywhere;
+  }
+
+  .events-hero > p {
+    font-size: 0.9rem;
+  }
+
+  .events-tabs {
+    gap: 10px;
+  }
+
+  .events-tab {
+    min-height: 44px;
+    padding: 11px 18px;
+    font-size: 0.75rem;
+  }
+
+  .events-upcoming {
+    padding: 20px 16px 60px;
+  }
+
+  .events-card-image {
+    height: 220px;
+  }
+
+  .events-card-content {
+    padding: 22px;
+  }
+
+  .events-card-content h2 {
+    font-size: 1.3rem;
+  }
+
+  /* FOLDER GRID */
+
+  .events-folder-archive {
+    padding: 25px 10px 65px;
+  }
+
+  .events-folder-heading {
+    margin-bottom: 25px;
+  }
+
+  .events-folder-heading p {
+    font-size: 0.85rem;
+  }
+
+  .events-folder-preview-grid {
+    grid-template-columns: repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+    column-gap: 5px;
+    row-gap: 22px;
+
+    padding: 10px 0 45px;
+  }
+
+  .events-folder-preview-stage {
+    height: 260px;
+  }
+
+  .events-folder-preview-count {
+    margin-top: -25px;
+    padding: 6px 11px;
+    font-size: 0.7rem;
+  }
+
+  /* YEAR HEADING */
+
+  .events-year-heading-row {
+    flex-direction: column;
+    align-items: center;
+
+    gap: 18px;
+
+    min-height: 190px;
+    margin-top: 100px;
+    padding-top: 60px;
+  }
+
+  .events-year-heading-row .events-glass-back {
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+
+  .events-year-heading-row .events-glass-back:hover {
+    transform: none;
+  }
+
+  .events-year-heading-text h1 {
+    font-size: clamp(45px, 10vw, 65px);
+  }
+
+  .events-glass-back {
+    min-height: 42px;
+    padding: 10px 18px;
+    font-size: 0.8rem;
+  }
+
+  /* EVENT DETAILS */
+
+  .events-detail-header {
+    padding: 200px 18px 30px;
+  }
+
+  .events-detail-header h1 {
+    font-size: clamp(2rem, 7vw, 3rem);
+  }
+
+  .events-photo-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px 18px 40px;
+  }
+
+  .events-photo-item img {
+    height: 240px;
+  }
+
+  .events-description {
+    padding: 0 18px 70px;
+  }
+
+  .events-description-glass {
+    padding: 25px;
+  }
+
+  .events-description-glass h2 {
+    font-size: 1.4rem;
+  }
+
+  .events-description-glass p {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  .events-lightbox {
+    padding: 12px;
+  }
+
+  .events-lightbox > img {
+    max-width: 95vw;
+    max-height: 85vh;
+  }
+
+  .events-lightbox-close {
+    top: 15px;
+    right: 15px;
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* =========================================
+   VERY SMALL SCREENS
+========================================= */
+
+@media (max-width: 400px) {
+  .events-folder-preview-grid {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+    row-gap: 20px;
+  }
+
+  .events-folder-preview-stage {
+    height: 350px;
+  }
+
+  .events-folder-preview-count {
+    margin-top: -35px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .events-tab,
+  .events-card,
+  .events-folder-preview-stage,
+  .events-folder-preview-count,
+  .events-glass-back,
+  .events-glass-back svg,
+  .events-photo-item {
+    transition: none;
+  }
+}
+/* =========================================
+   FONT SETTINGS — CHANGE FONTS HERE
+========================================= */
+
+.events-page {
+  --events-heading-font: "Poppins", sans-serif;
+  --events-body-font: "Poppins", sans-serif;
+  --events-button-font: "Poppins", sans-serif;
+}
+
+/* =========================================
+   APPLY FONT SETTINGS
+========================================= */
+
+/* Main headings */
+.events-hero h1,
+.events-folder-heading h2,
+.events-year-heading-text h1,
+.events-detail-header h1 {
+  font-family: var(--events-heading-font);
+}
+
+/* Small archive heading */
+.events-year-heading-text p {
+  font-family: var(--events-heading-font);
+}
+
+/* Buttons */
+.events-tab,
+.events-glass-back {
+  font-family: var(--events-button-font);
+}
+
+/* Body text */
+.events-hero p,
+.events-folder-heading p,
+.events-description p {
+  font-family: var(--events-body-font);
+}
+
+/* =========================================
+   MOBILE FOLDER GRID FIX
+========================================= */
+
+@media (max-width: 700px) {
+  .events-folder-preview-grid {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+    gap: 0;
+    margin: 0 auto;
+    padding: 0 0 30px;
+  }
+
+  .events-folder-preview-stage {
+    height: 460px;
+  }
+
+  .events-folder-preview-button {
+    width: 100%;
+  }
+}
+
+/* DESKTOP — REDUCE VERTICAL GAP */
+
+@media (min-width: 1025px) {
+  .events-folder-preview-grid {
+    row-gap: 0;
+  }
+
+  .events-folder-preview-stage {
+    height: 490px;
+  }
+}
+
+/* =========================================
+   UPCOMING EVENTS — 2026 FOLDER
+========================================= */
+
+.events-upcoming-folder {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 35px 20px 70px;
+}
+
+.events-upcoming-folder-heading {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.events-upcoming-folder-heading h2 {
+  color: #ffffff;
+  font-family: var(--events-heading-font);
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  margin: 0 0 12px;
+}
+
+.events-upcoming-folder-heading p {
+  color: rgba(255, 255, 255, 0.65);
+  font-family: var(--events-body-font);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.events-upcoming-folder-preview {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.events-upcoming-folder-preview
+.events-folder-preview-stage {
+  height: 520px;
+}
+
+@media (max-width: 700px) {
+  .events-upcoming-folder {
+    padding: 25px 15px 50px;
+  }
+
+  .events-upcoming-folder-preview {
+    max-width: 420px;
+  }
+
+  .events-upcoming-folder-preview
+  .events-folder-preview-stage {
+    height: 440px;
+  }
+}

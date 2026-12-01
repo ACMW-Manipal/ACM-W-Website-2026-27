@@ -1,0 +1,43 @@
+
+.main-app-container {
+  min-height: 100vh;
+  background: #030014;
+  color: #fff;
+}
+
+/* Placeholder pages */
+
+.placeholder-page {
+  min-height: 72vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 920px;
+  padding: 96px clamp(20px, 8vw, 96px);
+}
+
+.placeholder-page h1 {
+  max-width: 760px;
+  margin: 0 0 20px;
+  font-size: clamp(2.8rem, 8vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.placeholder-page p {
+  max-width: 640px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 1.2rem;
+  line-height: 1.7;
+}
+
+.placeholder-page .eyebrow {
+  margin-bottom: 18px;
+  color: #2B609E;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+}

@@ -1,0 +1,485 @@
+
+/* =========================================
+   ACM-W MANIPAL NAVBAR
+========================================= */
+
+/* MAIN NAVBAR WRAPPER */
+
+.acmw-nav-wrapper {
+  position: fixed;
+  top: 24px;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+  gap: 24px;
+
+  width: 100%;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   REFLECTIVE GLASS EFFECT
+========================================= */
+
+.acmw-glass-container {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.18),
+    rgba(255, 255, 255, 0.045) 55%,
+    rgba(255, 255, 255, 0.12)
+  );
+
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 100px;
+
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.35),
+    inset 0 -2px 5px rgba(255, 255, 255, 0.08),
+    0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================================
+   ACM-W LOGO GLASS PLAQUE
+========================================= */
+
+.acmw-nav-logo {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 110px;
+  height: 100px;
+  padding: 0;
+
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.18),
+    rgba(255, 255, 255, 0.045) 55%,
+    rgba(255, 255, 255, 0.12)
+  );
+
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 22px;
+
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.35),
+    inset 0 -2px 5px rgba(255, 255, 255, 0.08),
+    0 10px 30px rgba(0, 0, 0, 0.25);
+
+  text-decoration: none;
+
+  transition:
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.acmw-nav-logo img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  object-fit: contain;
+
+  transform: scale(1.08);
+  transition: transform 0.3s ease;
+}
+
+.acmw-nav-logo:hover {
+  border-color: rgba(255, 255, 255, 0.45);
+
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.4),
+    0 0 20px rgba(43, 96, 158, 0.25),
+    0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.acmw-nav-logo img:hover {
+  transform: scale(1.13);
+}
+
+/* =========================================
+   DESKTOP GLASS NAVBAR
+========================================= */
+
+.acmw-navbar {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: fit-content;
+  height: auto;
+
+  padding: 5px 40px;
+  margin: 0;
+
+  box-sizing: border-box;
+}
+
+/* =========================================
+   NAVIGATION LINKS
+========================================= */
+
+.acmw-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: nowrap;
+
+  list-style: none;
+  position: relative;
+
+  margin: 0;
+  padding: 0;
+}
+
+.acmw-nav-links li {
+  position: relative;
+  z-index: 2;
+
+  padding: 12px 22px;
+  cursor: pointer;
+}
+
+.acmw-nav-links a {
+  display: inline-block;
+
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+
+  font-size: 0.95rem;
+  font-weight: 500;
+  white-space: nowrap;
+
+  transition: color 0.3s ease;
+}
+
+.acmw-nav-links a:hover,
+.acmw-nav-links a.acmw-link-current {
+  color: #ffffff;
+}
+
+/* =========================================
+   ANIMATED GLASS HOVER BUBBLE
+========================================= */
+
+.acmw-nav-active-pill {
+  position: absolute;
+  top: 50%;
+  left: 0;
+
+  width: 0;
+  height: calc(100% - 12px);
+
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.28),
+    rgba(255, 255, 255, 0.06)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50px;
+  box-sizing: border-box;
+
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.4),
+    inset 0 -2px 4px rgba(255, 255, 255, 0.08),
+    0 4px 16px rgba(0, 0, 0, 0.12);
+
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
+  transform-origin: center;
+}
+
+/* =========================================
+   MOBILE MENU — HIDDEN ON DESKTOP
+========================================= */
+
+.acmw-mobile-menu-button {
+  display: none;
+}
+
+.acmw-mobile-menu {
+  display: none;
+}
+
+/* =========================================
+   TABLET — 851px TO 1050px
+========================================= */
+
+@media (min-width: 601px) and (max-width: 1050px) {
+
+  .acmw-nav-wrapper {
+    top: 18px;
+    gap: 14px;
+    padding: 0 16px;
+  }
+
+  .acmw-nav-logo {
+    width: 85px;
+    height: 75px;
+    padding: 4px;
+    border-radius: 16px;
+  }
+
+  .acmw-navbar {
+    max-width: calc(100vw - 130px);
+    padding: 5px 12px;
+  }
+
+  .acmw-nav-links li {
+    padding: 10px 11px;
+  }
+
+  .acmw-nav-links a {
+    font-size: 0.8rem;
+  }
+}
+
+/* =========================================
+   MOBILE — 850px AND BELOW
+========================================= */
+
+@media (max-width: 600px) {
+
+  .acmw-nav-wrapper {
+    position: fixed;
+    top: 12px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+
+    padding: 0 16px;
+    width: 100%;
+  }
+
+  /* ORIGINAL LOGO PLAQUE */
+
+  .acmw-nav-logo {
+    width: 65px;
+    height: 60px;
+    padding: 0.1px;
+    border-radius: 16px;
+  }
+
+  .acmw-nav-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  /* HIDE DESKTOP NAVBAR */
+
+  .acmw-navbar {
+    display: none;
+  }
+
+  /* HAMBURGER BUTTON */
+
+  .acmw-mobile-menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 52px;
+    height: 52px;
+
+    padding: 0;
+
+    color: #ffffff;
+    cursor: pointer;
+
+    border-radius: 18px;
+
+    transition:
+      transform 0.3s ease,
+      background 0.3s ease;
+  }
+
+  .acmw-mobile-menu-button:hover {
+    transform: scale(1.05);
+  }
+
+  /* MOBILE DROPDOWN */
+
+  .acmw-mobile-menu {
+    position: absolute;
+
+    top: calc(100% + 12px);
+    right: 16px;
+
+    display: block;
+
+    width: min(280px, calc(100vw - 32px));
+    max-height: calc(100dvh - 100px);
+    overflow-y: auto;
+
+    padding: 12px;
+
+    border-radius: 24px;
+
+    animation: acmw-menu-enter 0.25s ease-out;
+  }
+
+  .acmw-mobile-menu ul {
+    display: flex;
+    flex-direction: column;
+
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+
+    gap: 4px;
+  }
+
+  .acmw-mobile-menu li {
+    width: 100%;
+  }
+
+  .acmw-mobile-menu a {
+    display: block;
+
+    width: 100%;
+    padding: 14px 18px;
+
+    border-radius: 14px;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+      background 0.25s ease,
+      color 0.25s ease;
+  }
+
+  .acmw-mobile-menu a:hover,
+  .acmw-mobile-menu a.acmw-mobile-active {
+    color: #ffffff;
+
+    background: rgba(43, 96, 158, 0.35);
+  }
+}
+
+/* =========================================
+   SMALL PHONES — 400px AND BELOW
+========================================= */
+
+@media (max-width: 400px) {
+
+  .acmw-nav-wrapper {
+    padding: 0 12px;
+  }
+
+  .acmw-nav-logo {
+    width: 60px;
+    height: 55px;
+  }
+
+  .acmw-mobile-menu-button {
+    width: 48px;
+    height: 48px;
+  }
+
+  .acmw-mobile-menu {
+    right: 12px;
+    width: min(270px, calc(100vw - 24px));
+  }
+}
+
+/* =========================================
+   MOBILE MENU ANIMATION
+========================================= */
+
+@keyframes acmw-menu-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.acmw-mobile-menu-button:focus-visible,
+.acmw-mobile-menu a:focus-visible,
+.acmw-nav-links a:focus-visible,
+.acmw-nav-logo:focus-visible {
+  outline: 2px solid #74b7f4;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .acmw-mobile-menu,
+  .acmw-mobile-menu-button,
+  .acmw-nav-logo img {
+    animation: none;
+    transition: none;
+  }
+}
+/* COMPACT NAVBAR FOR NARROW WINDOWS */
+
+@media (min-width: 601px) and (max-width: 850px) {
+  .acmw-nav-wrapper {
+    gap: 10px;
+    padding: 0 12px;
+  }
+
+  .acmw-nav-logo {
+    width: 65px;
+    height: 60px;
+  }
+
+  .acmw-navbar {
+    padding: 5px 8px;
+    max-width: calc(100vw - 100px);
+  }
+
+  .acmw-nav-links li {
+    padding: 10px 7px;
+  }
+
+  .acmw-nav-links a {
+    font-size: 0.75rem;
+  }
+}

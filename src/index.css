@@ -1,0 +1,269 @@
+
+@import "tailwindcss";
+
+/* =========================================
+   ACM-W MANIPAL — GLOBAL DESIGN SYSTEM
+========================================= */
+
+:root {
+
+  /* =====================================
+     FONT FAMILIES
+  ===================================== */
+
+  --acmw-font-heading:
+    "Poppins", sans-serif;
+
+  --acmw-font-subheading:
+    "Manrope", sans-serif;
+
+  --acmw-font-body:
+    "Manrope", sans-serif;
+
+  --acmw-font-button:
+    "Manrope", sans-serif;
+
+  /* =====================================
+     RESPONSIVE FONT SIZES
+  ===================================== */
+
+  /* Main page headings:
+     EVENTS, GALLERY, BOARD, CONTACT */
+
+  --acmw-size-page-heading:
+    clamp(2.2rem, 5vw, 4rem);
+
+  /* Section headings:
+     Thoughts, Our Domains, FAQs */
+
+  --acmw-size-section-heading:
+    clamp(1.8rem, 3vw, 2.8rem);
+
+  /* Smaller headings */
+
+  --acmw-size-subheading:
+    clamp(1.25rem, 2vw, 1.75rem);
+
+  /* Description text */
+
+  --acmw-size-description:
+    clamp(1rem, 1.5vw, 1.125rem);
+
+  /* Normal body text */
+
+  --acmw-size-body:
+    1rem;
+
+  /* Button text */
+
+  --acmw-size-button:
+    clamp(0.875rem, 1vw, 1rem);
+
+  /* =====================================
+     COLORS
+  ===================================== */
+
+  --acmw-color-background:
+    #030014;
+
+  --acmw-color-primary:
+    #2B609E;
+
+  --acmw-color-text:
+    #ffffff;
+
+  --acmw-color-muted:
+    #9ca3af;
+
+  /* =====================================
+     GLOBAL SPACING
+  ===================================== */
+
+  --acmw-page-max-width:
+    1250px;
+
+  --acmw-page-padding:
+    clamp(18px, 4vw, 48px);
+
+  --acmw-section-spacing:
+    clamp(60px, 7vw, 100px);
+
+}
+
+/* =========================================
+   GLOBAL DEFAULTS
+========================================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  background:
+    var(--acmw-color-background);
+
+  color:
+    var(--acmw-color-text);
+
+  font-family:
+    var(--acmw-font-body);
+
+  font-size:
+    var(--acmw-size-body);
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================================
+   FORM ELEMENT FONTS
+========================================= */
+
+button,
+input,
+textarea,
+select {
+  font-family:
+    var(--acmw-font-button);
+}
+
+/* =========================================
+   REUSABLE PAGE HEADING
+========================================= */
+
+.acmw-page-title {
+  font-family:
+    var(--acmw-font-heading);
+
+  font-size:
+    var(--acmw-size-page-heading);
+
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+
+  background: linear-gradient(
+    180deg,
+    #ffffff 40%,
+    #888888 100%
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* =========================================
+   REUSABLE SECTION HEADING
+========================================= */
+
+.acmw-section-title {
+  font-family:
+    var(--acmw-font-heading);
+
+  font-size:
+    var(--acmw-size-section-heading);
+
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+/* =========================================
+   REUSABLE SUBHEADING
+========================================= */
+
+.acmw-subheading {
+  font-family:
+    var(--acmw-font-subheading);
+
+  font-size:
+    var(--acmw-size-subheading);
+
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* =========================================
+   REUSABLE DESCRIPTION
+========================================= */
+
+.acmw-description {
+  font-family:
+    var(--acmw-font-body);
+
+  font-size:
+    var(--acmw-size-description);
+
+  line-height: 1.7;
+
+  color:
+    var(--acmw-color-muted);
+}
+
+/* =========================================
+   REUSABLE BUTTON TYPOGRAPHY
+========================================= */
+
+.acmw-button {
+  font-family:
+    var(--acmw-font-button);
+
+  font-size:
+    var(--acmw-size-button);
+
+  font-weight: 600;
+}
+
+/* =========================================
+   MOBILE TYPOGRAPHY
+========================================= */
+
+@media (max-width: 720px) {
+
+  :root {
+
+    --acmw-size-page-heading:
+      clamp(2rem, 7vw, 3rem);
+
+    --acmw-size-section-heading:
+      clamp(1.5rem, 5vw, 2rem);
+
+    --acmw-page-padding:
+      clamp(18px, 5vw, 28px);
+
+  }
+
+}
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 400px) {
+
+  :root {
+
+    --acmw-size-page-heading:
+      clamp(1.8rem, 8vw, 2.4rem);
+
+  }
+
+}
+
+/* =========================================
+   CODE FONT
+========================================= */
+
+code {
+  font-family:
+    source-code-pro,
+    Menlo,
+    Monaco,
+    Consolas,
+    "Courier New",
+    monospace;
+}
