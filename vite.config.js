@@ -7,5 +7,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: "/ACM-W-Website-2026-27/",
+  base: "/",
 });

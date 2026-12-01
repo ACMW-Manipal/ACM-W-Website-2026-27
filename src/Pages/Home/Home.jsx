@@ -12,8 +12,7 @@ const domains = [
   {
     title: "Web Dev",
     fullTitle: "Web Development",
-    image:
-      "https://thumbs.dreamstime.com/b/developer-working-source-codes-computer-office-displaying-program-code-python-programming-243004463.jpg",
+    image: `${import.meta.env.BASE_URL}images/domains/webdev.jpg`,
     description:
       "Building responsive, scalable, and interactive web applications using modern frameworks.",
   },
